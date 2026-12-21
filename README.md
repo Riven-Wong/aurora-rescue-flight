@@ -1,8 +1,8 @@
 # Aurora Rescue
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--flight--game-blue)](https://make.fun/bounty/best-flight-game-20261220-1200)
-[![repo](https://img.shields.io/badge/GitHub-Riven--Wong%2Faurora--rescue--flight-black)](https://github.com/Riven-Wong/aurora-rescue-flight)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/Riven-Wong/aurora-rescue-flight/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/Riven-Wong/aurora-rescue-flight/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 **Eight supply drops under the northern lights, then home on the ice.**
 
