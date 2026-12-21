@@ -1,0 +1,62 @@
+/* Aurora Rescue — page chrome: a polar-night backdrop, the 1280x720 canvas
+   centred and scaled to fit, nothing else competing with the flight. */
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(1100px 480px at 50% -8%, rgba(64, 255, 170, 0.16), transparent 62%),
+    radial-gradient(900px 520px at 82% 0%, rgba(120, 90, 255, 0.14), transparent 60%),
+    linear-gradient(180deg, #040818 0%, #0a1836 55%, #10283f 100%);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+
+#game {
+  width: min(1280px, 100vw, 177.78vh);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  border: 1px solid rgba(120, 200, 255, 0.4);
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.65),
+    0 0 0 6px rgba(10, 24, 48, 0.55),
+    0 0 64px rgba(64, 255, 170, 0.12);
+  background: #07122a;
+  cursor: crosshair;
+}
+
+#fallback {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  #stage {
+    padding: 8px;
+  }
+
+  #game {
+    border-radius: 8px;
+  }
+}
